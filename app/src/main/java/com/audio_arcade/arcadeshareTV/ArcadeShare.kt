@@ -1,15 +1,15 @@
 //Copyright © 2024-2026 Audio_Arcade. Tous droits réservés.
-package com.audio_arcade.arcadeshare
+package com.audio_arcade.arcadeshareTV
 
 import android.content.Context
 import android.net.Uri
 import android.os.Handler
 import android.os.Looper
-import com.audio_arcade.arcadeshare.model.ShareState
-import com.audio_arcade.arcadeshare.network.DeviceId
-import com.audio_arcade.arcadeshare.network.ArcadeWebSocket
-import com.audio_arcade.arcadeshare.network.LinkTokenStore
-import com.audio_arcade.arcadeshare.network.optStringOrNull
+import com.audio_arcade.arcadeshareTV.model.ShareState
+import com.audio_arcade.arcadeshareTV.network.DeviceId
+import com.audio_arcade.arcadeshareTV.network.ArcadeWebSocket
+import com.audio_arcade.arcadeshareTV.network.LinkTokenStore
+import com.audio_arcade.arcadeshareTV.network.optStringOrNull
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.json.JSONArray
@@ -39,7 +39,7 @@ object ArcadeShare {
         .connectTimeout(10, TimeUnit.SECONDS)
         .build()
 
-    private const val SDK_VERSION_ID = "21682153549844344969"
+    private const val SDK_VERSION_ID = "58897821841643221101"
     private const val PREFS_NAME  = "arcadeshare_prefs"
     private const val KEY_SHARING = "sharing_enabled"
 
@@ -112,7 +112,7 @@ object ArcadeShare {
     // ── Compte Audio_Arcade lié (pseudo vérifié) ──────────────────────────────
 
     /** Plateforme déclarée au serveur (affichée dans « Applications connectées » du compte). */
-    internal const val PLATFORM = "Android"
+    internal const val PLATFORM = "AndroidTV"
 
     /** Pseudo réservé du compte lié, vérifié sur la dernière connexion (null = aucun). */
     @Volatile var linkedHandle: String? = null

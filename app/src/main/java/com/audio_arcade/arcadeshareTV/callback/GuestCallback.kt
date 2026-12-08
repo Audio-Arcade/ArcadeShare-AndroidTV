@@ -1,7 +1,7 @@
 //Copyright © 2024-2026 Audio_Arcade. Tous droits réservés.
-package com.audio_arcade.arcadeshare.callback
+package com.audio_arcade.arcadeshareTV.callback
 
-import com.audio_arcade.arcadeshare.model.ShareState
+import com.audio_arcade.arcadeshareTV.model.ShareState
 
 interface GuestCallback {
 

@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace  = "com.audio_arcade.arcadeshare"
+    namespace  = "com.audio_arcade.arcadeshareTV"
     compileSdk = 36
 
     defaultConfig {
@@ -41,9 +41,9 @@ afterEvaluate {
         publications {
             register<MavenPublication>("release") {
                 from(components["release"])
-                groupId = "com.github.Audio-Arcade"
-                artifactId = "arcadeshare"
-                version = "4.0.0"
+                groupId = "com.github.Audio-ArcadeTV"
+                artifactId = "arcadeshareTV"
+                version = "1.0.0"
             }
         }
     }

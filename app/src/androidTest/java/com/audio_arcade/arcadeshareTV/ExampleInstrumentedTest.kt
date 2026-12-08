@@ -1,4 +1,4 @@
-package com.audio_arcade.arcadeshare
+package com.audio_arcade.arcadeshareTV
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4

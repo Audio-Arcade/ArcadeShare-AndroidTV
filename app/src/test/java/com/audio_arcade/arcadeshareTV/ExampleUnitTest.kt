@@ -1,4 +1,4 @@
-package com.audio_arcade.arcadeshare
+package com.audio_arcade.arcadeshareTV
 
 import org.junit.Test
 

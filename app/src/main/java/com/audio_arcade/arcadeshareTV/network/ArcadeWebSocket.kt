@@ -1,10 +1,10 @@
 //Copyright © 2024-2026 Audio_Arcade. Tous droits réservés.
-package com.audio_arcade.arcadeshare.network
+package com.audio_arcade.arcadeshareTV.network
 
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
-import com.audio_arcade.arcadeshare.ArcadeShare
+import com.audio_arcade.arcadeshareTV.ArcadeShare
 import okhttp3.*
 import okio.ByteString
 import org.json.JSONObject

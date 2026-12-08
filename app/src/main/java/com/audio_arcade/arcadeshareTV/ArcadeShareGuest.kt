@@ -1,15 +1,15 @@
 //Copyright © 2024-2026 Audio_Arcade. Tous droits réservés.
-package com.audio_arcade.arcadeshare
+package com.audio_arcade.arcadeshareTV
 
 import android.content.Context
 import android.net.Uri
 import android.os.Handler
 import android.os.Looper
-import com.audio_arcade.arcadeshare.callback.GuestCallback
-import com.audio_arcade.arcadeshare.model.ShareState
-import com.audio_arcade.arcadeshare.network.ArcadeWebSocket
-import com.audio_arcade.arcadeshare.network.DeviceId
-import com.audio_arcade.arcadeshare.network.optStringOrNull
+import com.audio_arcade.arcadeshareTV.callback.GuestCallback
+import com.audio_arcade.arcadeshareTV.model.ShareState
+import com.audio_arcade.arcadeshareTV.network.ArcadeWebSocket
+import com.audio_arcade.arcadeshareTV.network.DeviceId
+import com.audio_arcade.arcadeshareTV.network.optStringOrNull
 import org.json.JSONObject
 
 class ArcadeShareGuest(

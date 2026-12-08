@@ -1,5 +1,5 @@
 //Copyright © 2024-2026 Audio_Arcade. Tous droits réservés.
-package com.audio_arcade.arcadeshare
+package com.audio_arcade.arcadeshareTV
 
 import android.content.Context
 import android.net.Uri
@@ -7,11 +7,11 @@ import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
 import android.provider.OpenableColumns
-import com.audio_arcade.arcadeshare.callback.HostCallback
-import com.audio_arcade.arcadeshare.model.RoomCode
-import com.audio_arcade.arcadeshare.model.ShareState
-import com.audio_arcade.arcadeshare.network.ArcadeWebSocket
-import com.audio_arcade.arcadeshare.network.DeviceId
+import com.audio_arcade.arcadeshareTV.callback.HostCallback
+import com.audio_arcade.arcadeshareTV.model.RoomCode
+import com.audio_arcade.arcadeshareTV.model.ShareState
+import com.audio_arcade.arcadeshareTV.network.ArcadeWebSocket
+import com.audio_arcade.arcadeshareTV.network.DeviceId
 import okhttp3.*
 import okhttp3.MediaType.Companion.toMediaTypeOrNull
 import okio.BufferedSink

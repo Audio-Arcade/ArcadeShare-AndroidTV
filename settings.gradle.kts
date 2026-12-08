@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "arcadeshare"
+rootProject.name = "arcadeshareTV"
 include(":app")
