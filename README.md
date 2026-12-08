@@ -1,5 +1,5 @@
 # Audio_Arcade_SDK
-[![](https://jitpack.io/v/Audio-Arcade/Audio_Arcade_SDK_Android.svg)](https://jitpack.io/#Audio-Arcade/ArcadeShare-AndroidTV)
+[![](https://jitpack.io/v/Audio-Arcade/ArcadeShare-AndroidTV.svg)](https://jitpack.io/#Audio-Arcade/ArcadeShare-AndroidTV)
 
 ## Arcade Share
 
