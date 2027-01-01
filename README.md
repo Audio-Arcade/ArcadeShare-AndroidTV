@@ -523,4 +523,4 @@ override fun onHostCertification(certified: Boolean?) {
 
 ---
 
-<sub>ArcadeShare SDK · Android · Audio_Arcade — La_TNT<br>Copyright © 2024–2026 Audio_Arcade. Tous droits réservés.</sub>
+<sub>ArcadeShare SDK · Android · Audio_Arcade — La_TNT<br>Copyright © 2024–2027 Audio_Arcade. Tous droits réservés</br>.</sub>
