@@ -1,4 +1,4 @@
-//Copyright © 2024-2026 Audio_Arcade. Tous droits réservés.
+//Copyright © 2024-2027 Audio_Arcade. Tous droits réservés.
 package com.audio_arcade.arcadeshareTV.network
 
 import android.content.Context
